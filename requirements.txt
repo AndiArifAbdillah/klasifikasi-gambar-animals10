@@ -1,0 +1,9 @@
+tensorflow==2.21.0
+tensorflowjs==3.21.0
+tensorflow-hub==0.16.1
+tf-keras==2.21.0
+kagglehub==1.0.2
+numpy==2.2.6
+matplotlib==3.10.9
+Pillow==12.2.0
+scikit-learn==1.7.2
